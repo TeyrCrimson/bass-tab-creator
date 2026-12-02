@@ -1,6 +1,14 @@
 # Plan: exercise the Demucs path of tools/transcribe
 
-Status: in progress (2026-11-29). Decided by Teyr: keep it out of `npm run verify`.
+Status: done, then **parked** (2026-12-03, Teyr). Steps 1-4 ran. Transcription quality is the open problem.
+
+## Result on a real song (first 120 s, compared with an independent pYIN pitch track of the stem)
+- Tuning is not the cause: the stem is within 3 cents of A440.
+- 515 notes: 66% exact pitch, 13% right note in the wrong octave, 15% a different note (about half of them
+  one semitone off, which is what made it sound like the wrong key), 7% with no clear bass pitch.
+- Likely fix when this resumes: correct each Basic Pitch note's pitch from the pYIN track and drop notes
+  above the bass range. Needs ground truth to evaluate (a song with a known-correct bass tab, or test
+  mixes built from the lessons), since measuring against pYIN itself would be circular.
 
 ## Why
 `bass-transcribe --separate` (Demucs -> Basic Pitch) shipped untested in v1. Solo-bass input is covered by
