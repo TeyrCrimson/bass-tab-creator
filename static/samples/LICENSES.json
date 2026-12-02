@@ -1,116 +1,102 @@
 {
 	"files": {
+		"finger-25.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 25,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/db2_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -4.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
 		"finger-28.wav": {
 			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
 			"root": 28,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -0.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
-		},
-		"finger-29.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 29,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -6.0 cents, lead-in trimmed by 3 ms, cut to 2 s)"
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/e2_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -20.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"finger-30.wav": {
 			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
 			"root": 30,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -12.0 cents, lead-in trimmed by 3 ms, cut to 2 s)"
-		},
-		"finger-31.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 31,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -10.0 cents, lead-in trimmed by 1 ms, cut to 2 s)"
-		},
-		"finger-32.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 32,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -6.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/gb2_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -2.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"finger-33.wav": {
 			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
 			"root": 33,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -1.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
-		},
-		"finger-34.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 34,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -8.0 cents, lead-in trimmed by 3 ms, cut to 2 s)"
-		},
-		"finger-35.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 35,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -6.5 cents, lead-in trimmed by 5 ms, cut to 2 s)"
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/a2_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +3.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"finger-36.wav": {
 			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
 			"root": 36,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by -0.0 cents, lead-in trimmed by 2 ms, cut to 2 s)"
-		},
-		"finger-37.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 37,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by +1.5 cents, lead-in trimmed by 3 ms, cut to 2 s)"
-		},
-		"finger-38.wav": {
-			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
-			"artic": "finger",
-			"root": 38,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by +2.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/c3_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +4.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"finger-39.wav": {
 			"licence": "CC0-1.0",
-			"author": "Andrea Biasior (FreePats \"Finger Bass YR\", Yamaha RBX)",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
 			"root": 39,
-			"source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR (version 2019-09-30; resampled to 22.05 kHz 16-bit, retuned by +2.5 cents, lead-in trimmed by 11 ms, cut to 2 s)"
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/eb3_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +1.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
-		"finger-49.wav": {
+		"finger-42.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
-			"root": 49
+			"root": 42,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/gb3_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +5.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
-		"finger-56.wav": {
+		"finger-45.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
-			"root": 56
+			"root": 45,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/a3_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +4.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"finger-48.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 48,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/c4_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -7.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"finger-51.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 51,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/eb4_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -3.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"finger-54.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 54,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/gb4_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +8.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"finger-57.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 57,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/a4_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -2.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"finger-60.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "finger",
+			"root": 60,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/c5_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -5.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"finger-63.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "finger",
-			"root": 63
-		},
-		"finger-70.wav": {
-			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
-			"artic": "finger",
-			"root": 70
+			"root": 63,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, sustain/eb5_f_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -8.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"harmonic-28.wav": {
 			"licence": "CC0-1.0",
@@ -161,54 +147,103 @@
 			"artic": "harmonic",
 			"root": 70
 		},
+		"muted-25.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 25,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/db2_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -4.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
 		"muted-28.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 28
+			"root": 28,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/e2_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -20.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
-		"muted-35.wav": {
+		"muted-30.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 35
+			"root": 30,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/gb2_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -2.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-33.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 33,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/a2_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +3.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-36.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 36,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/c3_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +4.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-39.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 39,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/eb3_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +1.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"muted-42.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 42
+			"root": 42,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/gb3_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +5.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
-		"muted-49.wav": {
+		"muted-45.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 49
+			"root": 45,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/a3_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +4.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
-		"muted-56.wav": {
+		"muted-48.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 56
+			"root": 48,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/c4_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -7.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-51.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 51,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/eb4_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -3.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-54.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 54,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/gb4_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by +8.5 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-57.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 57,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/a4_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -2.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
+		},
+		"muted-60.wav": {
+			"licence": "CC0-1.0",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
+			"artic": "muted",
+			"root": 60,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/c5_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -5.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"muted-63.wav": {
 			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
+			"author": "Karoryfer Lecolds (Growlybass, Squier Jazz Bass)",
 			"artic": "muted",
-			"root": 63
-		},
-		"muted-70.wav": {
-			"licence": "CC0-1.0",
-			"author": "bass-tab-creator contributors",
-			"source": "Generated by src/lib/audio/synth.ts",
-			"artic": "muted",
-			"root": 70
+			"root": 63,
+			"source": "https://sfzinstruments.github.io/basses/growlybass (v1.002, staccato/eb5_staccato_rr1.wav; resampled to 22.05 kHz 16-bit, retuned by -8.0 cents, lead-in trimmed by 0 ms, cut to 2 s)"
 		},
 		"pop-28.wav": {
 			"licence": "CC0-1.0",

@@ -17,7 +17,8 @@ function frames(len: number, sr: number, f: (k: number) => number) {
 export function envelope(x: Float32Array, sr = SR) {
 	return frames(x.length, sr, (k) => (k ? Math.abs(x[k] - x[k - 1]) : 0));
 }
-/** 4th-order Butterworth high-pass (two RBJ biquads). */
+/** 4th-order Butterworth high-pass (two RBJ biquads). Kept for band-limited checks. */
+export
 function highpass(x: Float32Array, fc: number, sr = SR) {
 	let y = x;
 	for (const q of [0.5412, 1.3066]) {
@@ -34,11 +35,22 @@ function highpass(x: Float32Array, fc: number, sr = SR) {
 	return y;
 }
 
-/** Envelope of the >5 kHz band: pluck transients are 10-40x louder there than the sustained tone,
- *  for both the recorded samples and the synthesised ones (partials < 4 kHz, < 5 kHz after pitch shift). */
+/** Attack envelope: mean |x| per 1 ms frame, full band. The recorded bass reaches half its peak within
+ *  4 ms of the pluck, while its high band only lights up 12-28 ms later (fret buzz), so onsets are read
+ *  from the whole signal. */
 export function transientEnvelope(x: Float32Array, sr = SR) {
-	const y = highpass(x, 5000, sr);
-	return frames(y.length, sr, (k) => Math.abs(y[k]));
+	return frames(x.length, sr, (k) => Math.abs(x[k]));
+}
+
+/** When a sound becomes audible: the first 1 ms frame at half of its peak in the 60 ms after `t`
+ *  (searching from 25 ms before). Catches slow attacks, lead-ins and late placement alike. */
+export function audibleStart(x: Float32Array, t: number, sr = SR): number | null {
+	const env = transientEnvelope(x, sr), c = Math.round(t * 1000);
+	let peak = 0;
+	for (let i = Math.max(0, c - 25); i <= Math.min(env.length - 1, c + 60); i++) peak = Math.max(peak, env[i]);
+	if (peak < 1e-4) return null;
+	for (let i = Math.max(0, c - 25); i <= c + 60; i++) if (env[i] >= peak / 2) return i / 1000;
+	return null;
 }
 
 const rise = (env: Float32Array, i: number) => (env[i + 1] ?? 0) - (env[i - 1] ?? 0);

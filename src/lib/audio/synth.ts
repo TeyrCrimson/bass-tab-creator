@@ -3,9 +3,11 @@
 export type Artic = 'finger' | 'slap' | 'pop' | 'muted' | 'harmonic';
 export const ARTICS: Artic[] = ['finger', 'slap', 'pop', 'muted', 'harmonic'];
 export const ROOTS = [28, 35, 42, 49, 56, 63, 70];
-/** Roots covered by recorded samples (FreePats Finger Bass YR, CC0) are not synthesised. */
-export const RECORDED: Partial<Record<Artic, number[]>> = { finger: [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] };
-export const synthRoots = (a: Artic) => ROOTS.filter((r) => !RECORDED[a]?.length || r > Math.max(...RECORDED[a]!) + 6);
+/** Articulations played from recordings (Karoryfer Growlybass, CC0: see tools/samples/convert_growlybass.py)
+ *  are not synthesised at all, so no note of them ever switches to a synthetic tone. */
+const GROWLY = [25, 28, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63];
+export const RECORDED: Partial<Record<Artic, number[]>> = { finger: GROWLY, muted: GROWLY };
+export const synthRoots = (a: Artic) => (RECORDED[a] ? [] : ROOTS);
 export const SAMPLE_RATE = 22050;
 /** Partials stop below 4 kHz; above that only the pluck transient (noise burst) lives, as on a recorded DI bass. */
 const MAX_PARTIAL_HZ = 4000;

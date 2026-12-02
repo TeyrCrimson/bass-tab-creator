@@ -1,10 +1,10 @@
-// Offline render of every lesson: onsets within ±10 ms and pitches within ±30 cents of the fixture,
+// Offline render of every lesson: each note audible within ±10 ms of its time, pitches within ±30 cents,
 // metronome clicks on the beats, repeats and A-B loops followed, no lesson silent.
 import { describe, expect, it } from 'vitest';
 import { schedule, type Hit } from '../../src/lib/audio/schedule';
 import { render } from '../../src/lib/audio/render';
 import { bank, lesson, lessonKeys } from '../unit/helpers';
-import { centsOff, envelope, onsetNear, onsets, rms, SR, transientEnvelope } from './analysis';
+import { audibleStart, centsOff, envelope, onsetNear, onsets, rms, SR, transientEnvelope } from './analysis';
 
 const B = bank();
 
@@ -22,21 +22,37 @@ describe('lesson audio render', () => {
 		const s = schedule(score);
 		const x = render(s, B, SR);
 		expect(rms(x), 'silent').toBeGreaterThan(0.01);
-		const env = transientEnvelope(x);
 		const times = [...new Set(s.hits.map((h) => h.time))];
 		const expectedNotes = score.bars.reduce((a, b) => a + b.voices[0].filter((e) => e.notes.length).length, 0);
 		expect(times.length, 'some notes were not scheduled').toBeGreaterThan(0);
 		expect(s.hits.length).toBeGreaterThanOrEqual(Math.min(expectedNotes, 1));
 		for (const t of times) {
-			const got = onsetNear(env, t);
-			expect(got, `${key}: no onset near ${t.toFixed(3)}s`).not.toBeNull();
-			expect(Math.abs(got! - t) * 1000, `${key}: onset at ${t.toFixed(3)}s found at ${got}`).toBeLessThanOrEqual(10);
+			// Mixing is additive, so rendering just this onset's notes gives exactly their sound in the mix.
+			const got = audibleStart(render({ ...s, hits: s.hits.filter((h) => h.time === t) }, B, SR), t);
+			expect(got, `${key}: nothing audible near ${t.toFixed(3)}s`).not.toBeNull();
+			expect(Math.abs(got! - t) * 1000, `${key}: note at ${t.toFixed(3)}s becomes audible at ${got!.toFixed(3)}s`).toBeLessThanOrEqual(10);
 		}
 		for (const h of s.hits.filter((h) => !h.dead)) {
 			const [a, b] = pitchWindow(h);
 			const c = centsOff(x, a, b, h.midi);
 			expect(Math.abs(c), `${key}: MIDI ${h.midi} at ${h.time.toFixed(3)}s is ${c} cents off`).toBeLessThanOrEqual(30);
 		}
+	});
+});
+
+describe('the audible-start check', () => {
+	it('flags a sample with a 20 ms soft lead-in as late (the old D#2 problem)', () => {
+		const s = schedule(lesson('rests-ties-dots/quarter-rests'));
+		const slow = structuredClone(B);
+		for (const smp of slow.finger) {
+			const pad = Math.round(0.02 * smp.sr), out = new Float32Array(smp.data.length + pad);
+			out.set(smp.data.map((v, i) => v * Math.min(1, i / pad) ** 3), pad); // quiet swell before the pluck
+			smp.data = out;
+		}
+		const t = s.hits[0].time;
+		const one = { ...s, hits: [s.hits[0]] };
+		expect(Math.abs(audibleStart(render(one, B, SR), t)! - t) * 1000).toBeLessThanOrEqual(10);
+		expect(Math.abs(audibleStart(render(one, slow, SR), t)! - t) * 1000).toBeGreaterThan(10);
 	});
 });
 
