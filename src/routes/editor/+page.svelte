@@ -3,10 +3,10 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { base, resolve } from '$app/paths';
-	import { barMeta, newScore, tempoUnit, pitchName, TECHNIQUES, TUNINGS, type Duration, type Score, type Technique } from '$lib/model';
+	import { barMeta, newScore, parsePitch, pitchName, tempoUnit, TECHNIQUES, TUNINGS, type Duration, type NoteEvent, type Score, type Technique } from '$lib/model';
 	import { applyChange, clearEvent, insertEvent } from '$lib/model/rebar';
-	import { place } from '$lib/model/fret';
-	import { parseEvent, type Mode } from '$lib/model/token';
+	import { place, positions } from '$lib/model/fret';
+	import { HARMONIC, parseEvent, type Mode } from '$lib/model/token';
 	import { renderTab } from '$lib/notation/tab';
 	import { renderLetter } from '$lib/notation/letter';
 	import { autosaver, download, getScore, saveScore } from '$lib/storage';
@@ -73,24 +73,41 @@
 		return null;
 	}
 
+	let notice = $state('');
 	function add(e?: Event, mode: Mode = entry) {
 		e?.preventDefault();
 		if (!score) return;
+		notice = '';
+		const tokens = token.split(/\s+/).filter(Boolean);
+		if (!tokens.length) { error = `Type a note first, for example ${placeholder[mode].split(' ')[0]}`; return; }
 		try {
 			error = '';
 			let s = score;
-			for (const t of token.split(/\s+/).filter(Boolean)) {
-				const r = insertEvent(s, cursor.bar, cursor.index, parseEvent(t, mode, s.instrument, prevPos()));
+			const added: NoteEvent[] = [];
+			for (const t of tokens) {
+				const ev = parseEvent(t, mode, s.instrument, prevPos());
+				const r = insertEvent(s, cursor.bar, cursor.index, ev);
 				s = r.score;
 				cursor = { bar: r.bar, index: r.index };
+				added.push(ev);
 			}
 			commit(s);
 			token = '';
+			notice = `Added ${added.map(describe).join('; ')}`;
 		} catch (err) { error = (err as Error).message; }
 	}
 
+	/** "D2, A string fret 5, dotted quarter note" */
+	function describe(ev: NoteEvent) {
+		const d = DURS.find(([b]) => b === ev.dur.base)?.[2] ?? `1/${ev.dur.base}`;
+		const len = `${ev.dur.dots ? 'dotted ' : ''}${ev.dur.tuplet ? 'triplet ' : ''}${d} ${ev.notes.length ? 'note' : 'rest'}${ev.tie ? ', tied' : ''}`;
+		if (!ev.notes.length) return len;
+		const names = [...(score?.instrument.tuning ?? [])].map((p) => pitchName(p).replace(/-?\d+$/, ''));
+		return `${ev.notes.map((n) => `${pitchName(n.pitch)}, ${names[n.string]} string fret ${n.fret}`).join(' + ')}, ${len}`;
+	}
+
 	// Tap entry: rhythm + techniques + (string, fret) or (note name, accidental, octave) build the same token text.
-	const DURS: [Duration['base'], string, string][] = [[1, '1', 'whole'], [2, '1/2', 'half'], [4, '1/4', 'quarter'], [8, '1/8', 'eighth'], [16, '1/16', 'sixteenth'], [32, '1/32', 'thirty-second']];
+	const DURS: [Duration['base'], string, string][] = [[1, '1', 'whole'], [2, '1/2', 'half'], [4, '1/4', 'quarter'], [8, '1/8', 'eighth'], [16, '1/16', 'sixteenth']];
 	let dur = $state<Duration['base']>(4), dot = $state(false), triplet = $state(false), tie = $state(false);
 	let techs = $state<Technique[]>([]);
 	let tabString = $state(3), octave = $state(2), accidental = $state<'' | '#' | 'b'>('');
@@ -100,6 +117,22 @@
 		add(undefined, mode);
 	}
 	const toggleTech = (t: Technique) => (techs = techs.includes(t) ? techs.filter((x) => x !== t) : [...techs, t]);
+
+	// What's playable: buttons for anything that can't be played are disabled instead of failing on tap.
+	const NOTE_NAMES = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
+	const harmonicOn = $derived(techs.includes('harmonic'));
+	const fretOk = (f: number) => !harmonicOn || f in HARMONIC;
+	const playable = (p: number) => {
+		const tuning = score?.instrument.tuning ?? [];
+		return harmonicOn ? tuning.some((o) => Object.values(HARMONIC).includes(p - o)) : positions(p, tuning).length > 0;
+	};
+	const noteOk = (nm: string, oct = octave) => playable(parsePitch(`${nm}${accidental}${oct}`));
+	const octaveOk = (oct: number) => oct >= 0 && oct <= 6 && NOTE_NAMES.some((nm) => noteOk(nm, oct));
+	const greyed = $derived(entry === 'tab' ? Array.from({ length: 25 }, (_, f) => f).some((f) => !fretOk(f)) : NOTE_NAMES.some((nm) => !noteOk(nm)));
+	const selectedLabel = $derived.by(() => {
+		for (const b of score?.bars ?? []) for (const v of b.voices) for (const ev of v) if (ev.id === selected) return describe(ev);
+		return '';
+	});
 	const stringNames = $derived(score ? [...score.instrument.tuning].reverse().map((p) => pitchName(p).replace(/-?\d+$/, '')) : []);
 
 	/** Move the selected note(s) by semitones; stays on the same string when the fret allows. */
@@ -204,7 +237,6 @@
 	<div class="transport row" role="toolbar" aria-label="Playback">
 		<button class="primary" onclick={playToggle} aria-label={player.state === 'playing' ? 'Pause' : 'Play'} data-state={player.state}>{player.state === 'playing' ? '⏸ Pause' : '▶ Play'}</button>
 		<button onclick={() => player.stop()} aria-label="Stop">■ Stop</button>
-		<button onclick={() => player.play(score!, selected ? { eventId: selected } : { bar: cursor.bar })} disabled={!selected}>Play from selection</button>
 		<label><input type="checkbox" checked={player.metronome} onchange={(e) => player.setMetronome(e.currentTarget.checked)} /> Metronome</label>
 		<span class="dim" data-testid="position">{player.position.toFixed(2)}s</span>
 	</div>
@@ -231,6 +263,16 @@
 		<!-- eslint-enable svelte/no-at-html-tags -->
 	</div>
 
+	{#if selected && selectedLabel}
+		<div class="panel row selection" role="group" aria-label="Selected note">
+			<span class="grow">Selected: <b>{selectedLabel}</b></span>
+			<button type="button" onclick={() => nudge(1)}>▲ +1 semitone</button>
+			<button type="button" onclick={() => nudge(-1)}>▼ −1 semitone</button>
+			<button type="button" onclick={() => { commit(clearEvent(score!, selected!)); notice = 'Note deleted (its time is now a rest)'; }}>Delete note</button>
+			<button type="button" onclick={() => player.play(score!, { eventId: selected! })}>Play from here</button>
+		</div>
+	{/if}
+
 	<section class="panel entry" aria-label="Add notes">
 		<div class="row">
 			<label>Enter in
@@ -238,7 +280,7 @@
 					<option value="tab">Tab</option><option value="staff">Staff (pitch)</option><option value="letter">Letters</option>
 				</select>
 			</label>
-			<span class="dim">Bar {cursor.bar + 1}, slot {cursor.index + 1}</span>
+			<span class="dim">Next note goes in bar {cursor.bar + 1}, slot {cursor.index + 1}</span>
 		</div>
 		<div class="row" role="group" aria-label="Rhythm">
 			{#each DURS as [b, label, nm] (b)}
@@ -249,11 +291,14 @@
 			<button type="button" aria-pressed={tie} onclick={() => (tie = !tie)}>tie</button>
 			<button type="button" onclick={() => enter('r', 'tab')}>Rest</button>
 		</div>
-		<div class="row techs" role="group" aria-label="Techniques">
-			{#each TECHNIQUES as t (t)}
-				<button type="button" class="chip" aria-pressed={techs.includes(t)} onclick={() => toggleTech(t)}>{t}</button>
-			{/each}
-		</div>
+		<details class="techs">
+			<summary>Techniques{techs.length ? `: ${techs.join(', ')}` : ' (none)'}</summary>
+			<div class="row" role="group" aria-label="Techniques">
+				{#each TECHNIQUES as t (t)}
+					<button type="button" class="chip" aria-pressed={techs.includes(t)} onclick={() => toggleTech(t)}>{t}</button>
+				{/each}
+			</div>
+		</details>
 		{#if entry === 'tab'}
 			<div class="row" role="group" aria-label="String">
 				{#each stringNames as nm, k (k)}
@@ -262,36 +307,35 @@
 			</div>
 			<div class="pad" role="group" aria-label="Fret">
 				{#each Array.from({ length: 25 }, (_, f) => f) as f (f)}
-					<button type="button" aria-label={`Fret ${f}`} onclick={() => enter(`${tabString}:${f}`, 'tab')}>{f}</button>
+					<button type="button" aria-label={`Fret ${f}`} disabled={!fretOk(f)} onclick={() => enter(`${tabString}:${f}`, 'tab')}>{f}</button>
 				{/each}
 			</div>
 		{:else}
 			<div class="row" role="group" aria-label="Accidental and octave">
 				<button type="button" aria-pressed={accidental === '#'} aria-label="♯ sharp" onclick={() => (accidental = accidental === '#' ? '' : '#')}>♯</button>
 				<button type="button" aria-pressed={accidental === 'b'} aria-label="♭ flat" onclick={() => (accidental = accidental === 'b' ? '' : 'b')}>♭</button>
-				<button type="button" aria-label="Octave down" onclick={() => (octave = Math.max(0, octave - 1))}>−</button>
+				<button type="button" aria-label="Octave down" disabled={!octaveOk(octave - 1)} onclick={() => (octave -= 1)}>−</button>
 				<span aria-live="polite">Octave {octave}</span>
-				<button type="button" aria-label="Octave up" onclick={() => (octave = Math.min(5, octave + 1))}>+</button>
+				<button type="button" aria-label="Octave up" disabled={!octaveOk(octave + 1)} onclick={() => (octave += 1)}>+</button>
 			</div>
 			<div class="pad" role="group" aria-label="Note">
-				{#each ['C', 'D', 'E', 'F', 'G', 'A', 'B'] as nm (nm)}
-					<button type="button" aria-label={`Note ${nm}${accidental}${octave}`} onclick={() => enter(`${nm}${accidental}${octave}`, entry)}>{nm}{accidental}{octave}</button>
+				{#each NOTE_NAMES as nm (nm)}
+					<button type="button" aria-label={`Note ${nm}${accidental}${octave}`} disabled={!noteOk(nm)} onclick={() => enter(`${nm}${accidental}${octave}`, entry)}>{nm}{accidental}{octave}</button>
 				{/each}
 			</div>
 		{/if}
-		<div class="row">
-			<button type="button" onclick={() => nudge(1)} disabled={!selected}>▲ +1 semitone</button>
-			<button type="button" onclick={() => nudge(-1)} disabled={!selected}>▼ −1 semitone</button>
-		</div>
-	<form onsubmit={add}>
-		<div class="row">
-			<input class="grow" bind:value={token} placeholder={placeholder[entry]} aria-label="Note entry" autocapitalize="off" autocomplete="off" spellcheck="false" />
-			<button class="primary" type="submit">Add</button>
-			<button type="button" onclick={() => selected && commit(clearEvent(score!, selected))} disabled={!selected}>Clear selected</button>
-		</div>
-		<p class="dim small">Space-separate several. Durations 1 2 4 8 16 32, "." dots, "t" triplet, "~" tie, "r" rest, "+" chord, "&#123;Am7&#125;" chord symbol, [slide,hammer,pull,dead,ghost,harmonic,slap,pop,mute,staccato,accent].</p>
-	</form>
-		{#if error}<p class="error" role="alert">{error}</p>{/if}
+		{#if greyed}<p class="dim small">Greyed out: {harmonicOn ? 'natural harmonics only ring at frets 3, 4, 5, 7, 9 and 12' : `not playable on this tuning (${score.instrument.preset ?? 'custom'})`}.</p>{/if}
+		{#if error}<p class="error" role="alert">{error}</p>{:else if notice}<p class="ok" role="status">{notice}</p>{/if}
+		<details>
+			<summary>Type notes instead</summary>
+			<form onsubmit={add}>
+				<div class="row">
+					<input class="grow" bind:value={token} placeholder={placeholder[entry]} aria-label="Note entry" autocapitalize="off" autocomplete="off" spellcheck="false" />
+					<button class="primary" type="submit">Add</button>
+				</div>
+				<p class="dim small">Space-separate several. Durations 1 2 4 8 16 32, "." dots, "t" triplet, "~" tie, "r" rest, "+" chord, "&#123;Am7&#125;" chord symbol, [slide,hammer,pull,dead,ghost,harmonic,slap,pop,mute,staccato,accent].</p>
+			</form>
+		</details>
 	</section>
 
 	<details class="panel">
@@ -347,6 +391,14 @@
 	.entry :global(button[aria-pressed='true']) { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 	.chip { padding: 0 10px; }
 	.techs { margin-top: 6px; }
+	.ok { color: var(--accent); margin: 6px 0; }
+	.selection { position: sticky; bottom: 0; z-index: 1; }
+	.selection .grow { flex-basis: 100%; }
+	.entry summary { border: 1px solid var(--line); border-radius: 8px; padding: 0 12px; margin: 6px 0; width: fit-content; font-weight: 500; }
+	.entry summary::before { content: '▸'; margin-right: 8px; }
+	.entry details[open] > summary::before { content: '▾'; }
+	.entry summary::-webkit-details-marker { display: none; }
+	.entry button:disabled { opacity: 0.35; cursor: not-allowed; }
 	input[type='number'] { width: 5em; }
 	summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
 </style>

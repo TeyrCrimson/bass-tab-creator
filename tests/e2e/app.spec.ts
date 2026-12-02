@@ -19,11 +19,27 @@ test('draft a bar in each notation, save, reload, still there', async ({ page })
 	await page.getByRole('button', { name: 'quarter note 1/4' }).click();
 	await page.getByRole('button', { name: 'A string' }).click();
 	await page.getByRole('button', { name: 'Fret 5', exact: true }).click();
+	await expect(page.getByRole('status').filter({ hasText: 'Added D2, A string fret 5, quarter note' })).toBeVisible();
+	// harmonics only ring at some frets: the others are disabled instead of failing on tap
+	await page.getByText('Techniques (none)').click();
+	await page.getByRole('button', { name: 'harmonic' }).click();
+	await expect(page.getByRole('button', { name: 'Fret 6', exact: true })).toBeDisabled();
+	await expect(page.getByRole('button', { name: 'Fret 7', exact: true })).toBeEnabled();
+	await page.getByRole('button', { name: 'harmonic' }).click();
 	// staff: tap note D in octave 2
 	await entry.selectOption('staff');
 	await page.getByRole('button', { name: 'Note D2' }).click();
+	// out-of-range notes are disabled: E1 is the lowest note on a 4-string, so C1 and D1 can't be played
+	await page.getByRole('button', { name: 'Octave down' }).click();
+	await expect(page.getByRole('button', { name: 'Note D1' })).toBeDisabled();
+	await expect(page.getByRole('button', { name: 'Note E1' })).toBeEnabled();
+	await expect(page.getByRole('button', { name: 'Octave down' })).toBeDisabled();
+	await page.getByRole('button', { name: 'Octave up' }).click();
 	// letters: typed entry still works
 	await entry.selectOption('letter');
+	await page.getByText('Type notes instead').click();
+	await page.getByRole('button', { name: 'Add', exact: true }).click();
+	await expect(page.getByRole('alert')).toContainText('Type a note first');
 	await page.getByLabel('Note entry').fill('E2/8 G2/8');
 	await page.getByRole('button', { name: 'Add', exact: true }).click();
 	await expect(page.getByRole('alert')).toHaveCount(0);
