@@ -6,4 +6,4 @@ playwright-report/
 .venv/
 __pycache__/
 *.pyc
-audio/
+/audio/
