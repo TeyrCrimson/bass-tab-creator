@@ -1,0 +1,161 @@
+{
+	"version": 1,
+	"id": "lesson-chord-symbols-walking-ii-v-i",
+	"title": "Walking a ii–V–I",
+	"description": "A walking line: chord tones on the strong beats, passing notes leading into the next chord.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 100,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						],
+						"chord": "Dm7"
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 41,
+								"string": 1,
+								"fret": 8
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							}
+						],
+						"chord": "G7"
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 35,
+								"string": 1,
+								"fret": 2
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 37,
+								"string": 1,
+								"fret": 4
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e9",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						],
+						"chord": "Cmaj7"
+					}
+				]
+			]
+		}
+	]
+}

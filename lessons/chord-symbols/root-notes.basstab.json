@@ -1,0 +1,103 @@
+{
+	"version": 1,
+	"id": "lesson-chord-symbols-root-notes",
+	"title": "Root notes under chord symbols",
+	"description": "Chord symbols above the staff tell you the harmony. The simplest bassline plays each chord's root.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						],
+						"chord": "Am"
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e2",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 29,
+								"string": 0,
+								"fret": 1
+							}
+						],
+						"chord": "F"
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						],
+						"chord": "C"
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e4",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							}
+						],
+						"chord": "G"
+					}
+				]
+			]
+		}
+	]
+}

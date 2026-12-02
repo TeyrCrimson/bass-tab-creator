@@ -1,0 +1,147 @@
+{
+	"version": 1,
+	"id": "lesson-sections-repeats-simple-repeat",
+	"title": "Simple repeat",
+	"description": "Play the bars between the repeat signs twice, then carry on.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 100,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			],
+			"repeatStart": true
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					}
+				]
+			],
+			"repeatEnd": 2
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e8",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

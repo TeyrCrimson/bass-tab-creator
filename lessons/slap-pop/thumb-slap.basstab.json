@@ -1,0 +1,131 @@
+{
+	"version": 1,
+	"id": "lesson-slap-pop-thumb-slap",
+	"title": "Thumb slap",
+	"description": "T marks a slap: bounce the side of the thumb off the string so it snaps against the frets.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 28,
+								"string": 0,
+								"fret": 0,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 28,
+								"string": 0,
+								"fret": 0,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 0,
+								"fret": 12,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 1,
+								"fret": 12,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e6",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 28,
+								"string": 0,
+								"fret": 0,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

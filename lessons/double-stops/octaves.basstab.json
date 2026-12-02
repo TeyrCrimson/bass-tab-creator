@@ -1,0 +1,107 @@
+{
+	"version": 1,
+	"id": "lesson-double-stops-octaves",
+	"title": "Octaves",
+	"description": "Root plus the same note an octave up, two strings over and two frets up.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							},
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							},
+							{
+								"pitch": 50,
+								"string": 3,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

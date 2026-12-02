@@ -1,0 +1,164 @@
+{
+	"version": 1,
+	"id": "lesson-mutes-staccato-accents-accents",
+	"title": "Accents",
+	"description": "The > mark means play that note louder than its neighbours, here on the off-beats.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e9",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

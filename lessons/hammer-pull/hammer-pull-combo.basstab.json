@@ -1,0 +1,138 @@
+{
+	"version": 1,
+	"id": "lesson-hammer-pull-hammer-pull-combo",
+	"title": "Hammer-on then pull-off",
+	"description": "One pluck, three notes: hammer up, pull back down. A staple of funk fills.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7,
+								"tech": [
+									"hammer"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"pull"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"hammer"
+								]
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"pull"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e7",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

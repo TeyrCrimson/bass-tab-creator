@@ -1,0 +1,140 @@
+{
+	"version": 1,
+	"id": "lesson-sections-repeats-first-second-endings",
+	"title": "First and second endings",
+	"description": "Play through to the first ending, go back to the start, then skip the first ending and play the second.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 100,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			],
+			"repeatStart": true
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e5",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					}
+				]
+			],
+			"ending": [
+				1
+			],
+			"repeatEnd": 2
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e7",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					}
+				]
+			],
+			"ending": [
+				2
+			]
+		}
+	]
+}

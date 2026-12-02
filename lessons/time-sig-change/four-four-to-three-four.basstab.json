@@ -1,0 +1,150 @@
+{
+	"version": 1,
+	"id": "lesson-time-sig-change-four-four-to-three-four",
+	"title": "4/4 into 3/4",
+	"description": "The time signature changes from four beats per bar to three. The pulse stays the same; the bar gets shorter.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 100,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					}
+				]
+			],
+			"timeSig": [
+				3,
+				4
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e8",
+						"dur": {
+							"base": 2,
+							"dots": 1
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

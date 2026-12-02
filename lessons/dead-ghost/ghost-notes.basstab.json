@@ -1,0 +1,160 @@
+{
+	"version": 1,
+	"id": "lesson-dead-ghost-ghost-notes",
+	"title": "Ghost notes",
+	"description": "Notes in brackets are ghost notes: played very softly, felt more than heard, between accented notes.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"ghost"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"ghost"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"ghost"
+								]
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e8",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

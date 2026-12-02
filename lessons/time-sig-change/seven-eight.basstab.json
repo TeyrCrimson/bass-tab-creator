@@ -1,0 +1,149 @@
+{
+	"version": 1,
+	"id": "lesson-time-sig-change-seven-eight",
+	"title": "7/8 odd time",
+	"description": "7/8 groups as 2+2+3 eighth notes. Accent the start of each group.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 140,
+	"timeSig": [
+		7,
+		8
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0,
+								"tech": [
+									"accent"
+								]
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e8",
+						"dur": {
+							"base": 2,
+							"dots": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

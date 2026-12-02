@@ -1,0 +1,93 @@
+{
+	"version": 1,
+	"id": "lesson-slides-legato-slide-down",
+	"title": "Legato slide down",
+	"description": "The same move in the other direction: keep pressure on the string as you slide down.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"slide"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7,
+								"tech": [
+									"slide"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

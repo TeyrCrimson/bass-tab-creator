@@ -1,0 +1,151 @@
+{
+	"version": 1,
+	"id": "lesson-tuplets-sixteenth-triplets",
+	"title": "Sixteenth-note triplets",
+	"description": "Six notes per beat in two groups of three: a quick fill into the next note.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 16,
+							"tuplet": {
+								"n": 3,
+								"of": 2
+							}
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 16,
+							"tuplet": {
+								"n": 3,
+								"of": 2
+							}
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 16,
+							"tuplet": {
+								"n": 3,
+								"of": 2
+							}
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e8",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

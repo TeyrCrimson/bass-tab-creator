@@ -1,0 +1,195 @@
+{
+	"version": 1,
+	"id": "lesson-slap-pop-octave-pop",
+	"title": "Slapped octaves with pops",
+	"description": "Slap the root with the thumb (T), then pop the octave with a finger (P) by pulling the string up and letting it snap.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"pop"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"pop"
+								]
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"pop"
+								]
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"pop"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e9",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5,
+								"tech": [
+									"slap"
+								]
+							}
+						]
+					},
+					{
+						"id": "e10",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"pop"
+								]
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

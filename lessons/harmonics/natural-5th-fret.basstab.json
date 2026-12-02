@@ -1,0 +1,99 @@
+{
+	"version": 1,
+	"id": "lesson-harmonics-natural-5th-fret",
+	"title": "5th-fret harmonics",
+	"description": "At the 5th fret the harmonic is two octaves above the open string: bell-like and high.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 52,
+								"string": 0,
+								"fret": 5,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 57,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 62,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 67,
+								"string": 3,
+								"fret": 5,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{
+	"version": 1,
+	"id": "lesson-harmonics-natural-12th-fret",
+	"title": "12th-fret harmonics",
+	"description": "Lightly touch the string right above the 12th fret and pluck. The harmonic sounds an octave above the open string.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 0,
+								"fret": 12,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 1,
+								"fret": 12,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 50,
+								"string": 2,
+								"fret": 12,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 55,
+								"string": 3,
+								"fret": 12,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

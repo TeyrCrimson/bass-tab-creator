@@ -1,0 +1,265 @@
+{
+	"version": 1,
+	"id": "lesson-tempo-section-change-half-time-section",
+	"title": "Half-time section",
+	"description": "Halving the tempo for a section makes the same rhythm feel twice as heavy.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 120,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			],
+			"section": "Groove"
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e9",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e10",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e11",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e12",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 36,
+								"string": 1,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e13",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e14",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 2,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e15",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					},
+					{
+						"id": "e16",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 40,
+								"string": 2,
+								"fret": 2
+							}
+						]
+					}
+				]
+			],
+			"section": "Half time",
+			"tempo": 60
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e17",
+						"dur": {
+							"base": 1
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

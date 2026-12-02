@@ -1,0 +1,115 @@
+{
+	"version": 1,
+	"id": "lesson-rests-ties-dots-quarter-rests",
+	"title": "Quarter-note rests",
+	"description": "Rests are silence with a length. Here every note is followed by a quarter rest, so the groove breathes on beats 2 and 4.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 28,
+								"string": 0,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 4
+						},
+						"notes": []
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 1,
+								"fret": 0
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 4
+						},
+						"notes": []
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e5",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 4
+						},
+						"notes": []
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 4
+						},
+						"notes": [
+							{
+								"pitch": 35,
+								"string": 1,
+								"fret": 2
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 4
+						},
+						"notes": []
+					}
+				]
+			]
+		}
+	]
+}

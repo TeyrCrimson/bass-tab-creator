@@ -1,0 +1,107 @@
+{
+	"version": 1,
+	"id": "lesson-double-stops-fifths",
+	"title": "Fifths (power chords)",
+	"description": "Two notes at once, a fifth apart: root on a lower string, fifth two frets up on the next string.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							},
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							},
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 40,
+								"string": 1,
+								"fret": 7
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

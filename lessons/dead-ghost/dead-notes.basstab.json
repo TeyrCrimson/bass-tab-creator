@@ -1,0 +1,171 @@
+{
+	"version": 1,
+	"id": "lesson-dead-ghost-dead-notes",
+	"title": "Dead notes",
+	"description": "An x is a dead note: rest the fretting hand on the string without pressing it down and pluck. You hear a percussive click with no pitch.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 90,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"dead"
+								]
+							}
+						]
+					},
+					{
+						"id": "e3",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5,
+								"tech": [
+									"dead"
+								]
+							}
+						]
+					},
+					{
+						"id": "e5",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e6",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"dead"
+								]
+							}
+						]
+					},
+					{
+						"id": "e7",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 45,
+								"string": 2,
+								"fret": 7
+							}
+						]
+					},
+					{
+						"id": "e8",
+						"dur": {
+							"base": 8
+						},
+						"notes": [
+							{
+								"pitch": 43,
+								"string": 2,
+								"fret": 5,
+								"tech": [
+									"dead"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e9",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 38,
+								"string": 1,
+								"fret": 5
+							}
+						]
+					},
+					{
+						"id": "e10",
+						"dur": {
+							"base": 2
+						},
+						"notes": []
+					}
+				]
+			]
+		}
+	]
+}

@@ -1,0 +1,107 @@
+{
+	"version": 1,
+	"id": "lesson-double-stops-tenths",
+	"title": "Tenths",
+	"description": "Root on the E string and a tenth (an octave plus a third) on the G string: a wide, sweet chord sound.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 49,
+								"string": 3,
+								"fret": 6
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 31,
+								"string": 0,
+								"fret": 3
+							},
+							{
+								"pitch": 47,
+								"string": 3,
+								"fret": 4
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 29,
+								"string": 0,
+								"fret": 1
+							},
+							{
+								"pitch": 45,
+								"string": 3,
+								"fret": 2
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 33,
+								"string": 0,
+								"fret": 5
+							},
+							{
+								"pitch": 49,
+								"string": 3,
+								"fret": 6
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

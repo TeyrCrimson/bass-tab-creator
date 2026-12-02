@@ -1,0 +1,99 @@
+{
+	"version": 1,
+	"id": "lesson-harmonics-natural-7th-fret",
+	"title": "7th-fret harmonics",
+	"description": "At the 7th fret the harmonic is an octave and a fifth above the open string.",
+	"instrument": {
+		"strings": 4,
+		"tuning": [
+			28,
+			33,
+			38,
+			43
+		],
+		"preset": "4-standard"
+	},
+	"tempo": 80,
+	"timeSig": [
+		4,
+		4
+	],
+	"bars": [
+		{
+			"voices": [
+				[
+					{
+						"id": "e1",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 47,
+								"string": 0,
+								"fret": 7,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e2",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 52,
+								"string": 1,
+								"fret": 7,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		},
+		{
+			"voices": [
+				[
+					{
+						"id": "e3",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 57,
+								"string": 2,
+								"fret": 7,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					},
+					{
+						"id": "e4",
+						"dur": {
+							"base": 2
+						},
+						"notes": [
+							{
+								"pitch": 62,
+								"string": 3,
+								"fret": 7,
+								"tech": [
+									"harmonic"
+								]
+							}
+						]
+					}
+				]
+			]
+		}
+	]
+}

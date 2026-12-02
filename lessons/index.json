@@ -1,0 +1,238 @@
+{
+	"lessons": [
+		{
+			"feature": "rests-ties-dots",
+			"variation": "quarter-rests",
+			"title": "Quarter-note rests",
+			"explanation": "Rests are silence with a length. Here every note is followed by a quarter rest, so the groove breathes on beats 2 and 4."
+		},
+		{
+			"feature": "rests-ties-dots",
+			"variation": "tied-notes",
+			"title": "Ties across the barline",
+			"explanation": "A tie joins two notes of the same pitch into one longer note. The D at the end of bar 1 keeps ringing into bar 2 without being plucked again."
+		},
+		{
+			"feature": "rests-ties-dots",
+			"variation": "dotted-rhythms",
+			"title": "Dotted rhythms",
+			"explanation": "A dot adds half the note's value. Dotted eighth + sixteenth gives the classic long-short shuffle feel."
+		},
+		{
+			"feature": "tuplets",
+			"variation": "eighth-triplets",
+			"title": "Eighth-note triplets",
+			"explanation": "Three eighth notes in the time of two. Count \"1-trip-let, 2-trip-let\"."
+		},
+		{
+			"feature": "tuplets",
+			"variation": "quarter-triplets",
+			"title": "Quarter-note triplets",
+			"explanation": "Three quarter notes across two beats: a laid-back pull against the pulse."
+		},
+		{
+			"feature": "tuplets",
+			"variation": "sixteenth-triplets",
+			"title": "Sixteenth-note triplets",
+			"explanation": "Six notes per beat in two groups of three: a quick fill into the next note."
+		},
+		{
+			"feature": "slides",
+			"variation": "legato-slide-up",
+			"title": "Legato slide up",
+			"explanation": "Pluck the first note, then slide the same finger up the string to the second note without plucking again."
+		},
+		{
+			"feature": "slides",
+			"variation": "legato-slide-down",
+			"title": "Legato slide down",
+			"explanation": "The same move in the other direction: keep pressure on the string as you slide down."
+		},
+		{
+			"feature": "slides",
+			"variation": "slide-in",
+			"title": "Slide into a note",
+			"explanation": "Start a couple of frets below and slide up into the written note as you pluck it."
+		},
+		{
+			"feature": "hammer-pull",
+			"variation": "hammer-on",
+			"title": "Hammer-on",
+			"explanation": "Pluck the lower note, then hammer a fretting finger down to sound the higher note."
+		},
+		{
+			"feature": "hammer-pull",
+			"variation": "pull-off",
+			"title": "Pull-off",
+			"explanation": "Pluck the higher note, then pull the finger off sideways so the lower fretted note sounds."
+		},
+		{
+			"feature": "hammer-pull",
+			"variation": "hammer-pull-combo",
+			"title": "Hammer-on then pull-off",
+			"explanation": "One pluck, three notes: hammer up, pull back down. A staple of funk fills."
+		},
+		{
+			"feature": "dead-ghost",
+			"variation": "dead-notes",
+			"title": "Dead notes",
+			"explanation": "An x is a dead note: rest the fretting hand on the string without pressing it down and pluck. You hear a percussive click with no pitch."
+		},
+		{
+			"feature": "dead-ghost",
+			"variation": "ghost-notes",
+			"title": "Ghost notes",
+			"explanation": "Notes in brackets are ghost notes: played very softly, felt more than heard, between accented notes."
+		},
+		{
+			"feature": "dead-ghost",
+			"variation": "raked-dead-notes",
+			"title": "Raked dead notes into a note",
+			"explanation": "Rake across muted strings (x x) into a fretted note: a quick percussive pickup."
+		},
+		{
+			"feature": "harmonics",
+			"variation": "natural-12th-fret",
+			"title": "12th-fret harmonics",
+			"explanation": "Lightly touch the string right above the 12th fret and pluck. The harmonic sounds an octave above the open string."
+		},
+		{
+			"feature": "harmonics",
+			"variation": "natural-7th-fret",
+			"title": "7th-fret harmonics",
+			"explanation": "At the 7th fret the harmonic is an octave and a fifth above the open string."
+		},
+		{
+			"feature": "harmonics",
+			"variation": "natural-5th-fret",
+			"title": "5th-fret harmonics",
+			"explanation": "At the 5th fret the harmonic is two octaves above the open string: bell-like and high."
+		},
+		{
+			"feature": "double-stops",
+			"variation": "fifths",
+			"title": "Fifths (power chords)",
+			"explanation": "Two notes at once, a fifth apart: root on a lower string, fifth two frets up on the next string."
+		},
+		{
+			"feature": "double-stops",
+			"variation": "octaves",
+			"title": "Octaves",
+			"explanation": "Root plus the same note an octave up, two strings over and two frets up."
+		},
+		{
+			"feature": "double-stops",
+			"variation": "tenths",
+			"title": "Tenths",
+			"explanation": "Root on the E string and a tenth (an octave plus a third) on the G string: a wide, sweet chord sound."
+		},
+		{
+			"feature": "slap-pop",
+			"variation": "thumb-slap",
+			"title": "Thumb slap",
+			"explanation": "T marks a slap: bounce the side of the thumb off the string so it snaps against the frets."
+		},
+		{
+			"feature": "slap-pop",
+			"variation": "octave-pop",
+			"title": "Slapped octaves with pops",
+			"explanation": "Slap the root with the thumb (T), then pop the octave with a finger (P) by pulling the string up and letting it snap."
+		},
+		{
+			"feature": "slap-pop",
+			"variation": "slap-dead-pop-groove",
+			"title": "Slap, dead note, pop",
+			"explanation": "A basic slap groove: thumb on the root, a muted dead slap in between, and a pop on top."
+		},
+		{
+			"feature": "mutes-staccato-accents",
+			"variation": "palm-mute",
+			"title": "Palm mute",
+			"explanation": "PM: rest the side of the plucking hand on the strings near the bridge for a short, thumpy tone."
+		},
+		{
+			"feature": "mutes-staccato-accents",
+			"variation": "staccato",
+			"title": "Staccato",
+			"explanation": "A dot over the note means short: stop the note early by easing off the fret, leaving space before the next one."
+		},
+		{
+			"feature": "mutes-staccato-accents",
+			"variation": "accents",
+			"title": "Accents",
+			"explanation": "The > mark means play that note louder than its neighbours, here on the off-beats."
+		},
+		{
+			"feature": "sections-repeats",
+			"variation": "simple-repeat",
+			"title": "Simple repeat",
+			"explanation": "Play the bars between the repeat signs twice, then carry on."
+		},
+		{
+			"feature": "sections-repeats",
+			"variation": "first-second-endings",
+			"title": "First and second endings",
+			"explanation": "Play through to the first ending, go back to the start, then skip the first ending and play the second."
+		},
+		{
+			"feature": "sections-repeats",
+			"variation": "verse-chorus",
+			"title": "Verse and chorus sections",
+			"explanation": "Section names (Verse, Chorus) label parts of the song so you can find your place and loop a part."
+		},
+		{
+			"feature": "chord-symbols",
+			"variation": "root-notes",
+			"title": "Root notes under chord symbols",
+			"explanation": "Chord symbols above the staff tell you the harmony. The simplest bassline plays each chord's root."
+		},
+		{
+			"feature": "chord-symbols",
+			"variation": "arpeggios",
+			"title": "Arpeggios",
+			"explanation": "Spell each chord upward: root, third, fifth, octave."
+		},
+		{
+			"feature": "chord-symbols",
+			"variation": "walking-ii-v-i",
+			"title": "Walking a ii–V–I",
+			"explanation": "A walking line: chord tones on the strong beats, passing notes leading into the next chord."
+		},
+		{
+			"feature": "time-sig-change",
+			"variation": "four-four-to-three-four",
+			"title": "4/4 into 3/4",
+			"explanation": "The time signature changes from four beats per bar to three. The pulse stays the same; the bar gets shorter."
+		},
+		{
+			"feature": "time-sig-change",
+			"variation": "six-eight",
+			"title": "6/8 feel",
+			"explanation": "6/8 is felt in two big beats, each split in three. The metronome clicks on the two dotted-quarter beats."
+		},
+		{
+			"feature": "time-sig-change",
+			"variation": "seven-eight",
+			"title": "7/8 odd time",
+			"explanation": "7/8 groups as 2+2+3 eighth notes. Accent the start of each group."
+		},
+		{
+			"feature": "tempo-section-change",
+			"variation": "tempo-up-at-chorus",
+			"title": "Tempo up at the chorus",
+			"explanation": "The chorus starts faster. Tempo changes apply from that bar onward and never move the notes."
+		},
+		{
+			"feature": "tempo-section-change",
+			"variation": "tempo-drop-at-bridge",
+			"title": "Slower bridge",
+			"explanation": "The bridge drops to a slower tempo for contrast."
+		},
+		{
+			"feature": "tempo-section-change",
+			"variation": "half-time-section",
+			"title": "Half-time section",
+			"explanation": "Halving the tempo for a section makes the same rhythm feel twice as heavy."
+		}
+	]
+}
