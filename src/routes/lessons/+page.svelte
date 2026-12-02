@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { lessons } from './lessons';
 	const features = [...new Set(lessons.map((l) => l.feature))];
 </script>
@@ -11,7 +12,8 @@
 		<ul>
 			{#each lessons.filter((l) => l.feature === f) as l (l.variation)}
 				<li>
-					<a href={`/editor?lesson=${l.feature}/${l.variation}`}>{l.title}</a>
+					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() can't carry a query string; the path is resolved -->
+					<a href={`${resolve('/editor')}?lesson=${l.feature}/${l.variation}`}>{l.title}</a>
 					<p class="dim">{l.explanation}</p>
 				</li>
 			{/each}

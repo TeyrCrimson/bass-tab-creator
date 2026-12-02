@@ -3,7 +3,7 @@
 /// <reference lib="esnext" />
 /// <reference lib="webworker" />
 // Precache the app shell, every built chunk, the lessons and the sample bank; serve cache-first.
-import { build, files, prerendered, version } from '$service-worker';
+import { base, build, files, prerendered, version } from '$service-worker';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE = `bass-tab-creator-${version}`;
@@ -28,7 +28,7 @@ sw.addEventListener('fetch', (e) => {
 			return res;
 		} catch (err) {
 			void err;
-			return (await cache.match("/")) ?? Response.error();
+			return (await cache.match(base || '/')) ?? (await cache.match(`${base}/`)) ?? Response.error();
 		}
 	})());
 });

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
+	import { resolve } from '$app/paths';
 	import { newScore, type Score } from '$lib/model';
 	import { deleteScore, download, listScores, persist, saveScore } from '$lib/storage';
 	import { importers } from '$lib/import';
@@ -17,7 +18,8 @@
 
 	async function create() {
 		const s = await saveScore(newScore());
-		goto(`/editor?id=${s.id}`);
+		// eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() can't carry a query string; the path is resolved
+		goto(`${resolve('/editor')}?id=${s.id}`);
 	}
 	async function importFile(e: Event) {
 		const input = e.currentTarget as HTMLInputElement;
@@ -60,7 +62,8 @@
 	<ul class="list">
 		{#each scores as s (s.id)}
 			<li class="panel row">
-				<a href={`/editor?id=${s.id}`} class="title">{s.title}</a>
+				<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() can't carry a query string; the path is resolved -->
+				<a href={`${resolve('/editor')}?id=${s.id}`} class="title">{s.title}</a>
 				<span class="dim">{s.bars.length} bars · {new Date(s.updated ?? 0).toLocaleString()}</span>
 				<button class="ghost" onclick={() => remove(s)} aria-label={`Delete ${s.title}`}>Delete</button>
 			</li>

@@ -2,6 +2,7 @@
 // (current event id) that follows the score. Plays the offline-rendered buffer through Tone.js.
 import type { Score } from '$lib/model';
 import { schedule, timeOf, type Loop, type Schedule } from '$lib/audio/schedule';
+import { base } from '$app/paths';
 import { loadBank, render, type Bank } from '$lib/audio/render';
 
 type ToneNS = typeof import('tone');
@@ -12,7 +13,7 @@ let bank: Promise<Bank> | null = null;
 export async function unlockAudio() {
 	tone ??= await import('tone');
 	await tone.start();
-	bank ??= loadBank();
+	bank ??= loadBank(base);
 	return tone;
 }
 

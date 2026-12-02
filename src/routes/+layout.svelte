@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { unlockAudio } from '$lib/player/player.svelte';
 	let { children } = $props();
@@ -16,13 +17,13 @@
 		document.documentElement.dataset.theme = theme;
 		localStorage.setItem('theme', theme);
 	});
-	const links = [['/', 'Library'], ['/lessons', 'Lessons']];
+	const links = [['/', 'Library'], ['/lessons', 'Lessons']] as const;
 </script>
 
 <header>
 	<nav aria-label="Main">
 		{#each links as [href, label] (href)}
-			<a {href} aria-current={page.url.pathname === href ? 'page' : undefined}>{label}</a>
+			<a href={resolve(href)} aria-current={page.route.id === href ? 'page' : undefined}>{label}</a>
 		{/each}
 		<button class="ghost" onclick={() => (theme = theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? 'Light' : 'Dark'} theme</button>
 	</nav>

@@ -5,6 +5,8 @@ export default {
 	preprocess: vitePreprocess(),
 	kit: {
 		adapter: adapter({ fallback: undefined }),
-		files: { serviceWorker: 'src/routes/service-worker.ts' }
+		files: { serviceWorker: 'src/routes/service-worker.ts' },
+		// GitHub Pages serves the app from /bass-tab-creator; local dev and tests use the root.
+		paths: { base: process.env.BASE_PATH ?? '' }
 	}
 };

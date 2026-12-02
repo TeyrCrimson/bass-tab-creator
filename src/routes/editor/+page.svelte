@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
+	import { base, resolve } from '$app/paths';
 	import { barMeta, newScore, tempoUnit, pitchName, TECHNIQUES, TUNINGS, type Duration, type Score, type Technique } from '$lib/model';
 	import { applyChange, clearEvent, insertEvent } from '$lib/model/rebar';
 	import { place } from '$lib/model/fret';
@@ -40,7 +41,8 @@
 			else if (id) score = (await getScore(id)) ?? null;
 			else {
 				score = await saveScore(newScore());
-				goto(`/editor?id=${score.id}`, { replaceState: true });
+				// eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() can't carry a query string; the path is resolved
+				goto(`${resolve('/editor')}?id=${score.id}`, { replaceState: true });
 			}
 			if (!score) error = 'Score not found.';
 		})();
@@ -170,7 +172,7 @@
 		if (kind === 'pdf') download(`${name()}-${pdfMode.replace('+', '-')}.pdf`, await (await import('$lib/export/pdf')).toPdf(score, pdfMode, pdfTheme));
 		if (kind === 'wav') {
 			const [{ toWav }, { loadBank }] = await Promise.all([import('$lib/export/wav'), import('$lib/audio/render')]);
-			download(`${name()}.wav`, toWav(score, await loadBank(), { metronome: wavClick }));
+			download(`${name()}.wav`, toWav(score, await loadBank(base), { metronome: wavClick }));
 		}
 		status = `Exported ${kind.toUpperCase()}`;
 	}
@@ -179,7 +181,8 @@
 		if (!score) return;
 		const s = await saveScore({ ...score, id: crypto.randomUUID().slice(0, 8) });
 		lesson = null;
-		goto(`/editor?id=${s.id}`, { replaceState: true });
+		// eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() can't carry a query string; the path is resolved
+		goto(`${resolve('/editor')}?id=${s.id}`, { replaceState: true });
 		score = s;
 	}
 
